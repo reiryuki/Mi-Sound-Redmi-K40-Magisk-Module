@@ -39,6 +39,11 @@ https://t.me/androidryukimods/488
 
 ## Download Links and Changelog
 
+v7.0 https://github.com/reiryuki/Mi-Sound-Redmi-K40-Magisk-Module
+- Dolby Atmos:
+  - Add a new optional dolby.bass_freq to change bass-enhancer-cutoff-frequency values. Please read Optionals below.
+  - Fix sepolicy denials in Android 17
+
 v6.9 https://move2link.co/9d20648
 - Update libmagiskpolicy.so from Magisk (debug) 31.0 (31000)
 - Prepare /storage/emulated/"$UID"/Android/data/$PKG/ directories
@@ -85,10 +90,6 @@ v6.1
   - Add libutils.so as system_support
 - Abort if failed to mount mirror system at installation
 
-v6.0
-- Dolby Atmos: Fake Kitsune Mask detection
-- Improve /odm and /my_product support detection
-
 ## Download Tutorial
 https://t.me/ryukinotes/97
 
@@ -111,6 +112,8 @@ Possibility of bootloop or even softbrick or a service failure on Read-Only ROM 
 
 ## Optionals
 - https://t.me/ryukinotes/79
+- https://t.me/ryukinotes/8
+- https://t.me/ryukinotes/101
 - Global: https://t.me/ryukinotes/35
 - Stream: https://t.me/ryukinotes/52
 
