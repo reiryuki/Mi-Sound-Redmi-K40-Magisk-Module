@@ -39,7 +39,7 @@ https://t.me/androidryukimods/488
 
 ## Download Links and Changelog
 
-v7.0 https://github.com/reiryuki/Mi-Sound-Redmi-K40-Magisk-Module
+v7.0 https://move2link.co/3202ae9
 - Dolby Atmos:
   - Add a new optional dolby.bass_freq to change bass-enhancer-cutoff-frequency values. Please read Optionals below.
   - Fix sepolicy denials in Android 17
